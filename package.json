@@ -48,6 +48,11 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.5.3"
   },
+  "overrides": {
+    "cheerio": {
+      "parse5": "8.1.1"
+    }
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server.git"
