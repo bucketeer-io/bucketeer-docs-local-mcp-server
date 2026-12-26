@@ -32,13 +32,10 @@ export async function startMcpServer(): Promise<void> {
   const searchService = new SearchService(indexManager);
   console.error('Search service initialized.');
 
-  const server = new McpServer({
-    name: 'bucketeer-docs',
-    version: '1.0.0',
-    capabilities: {
-      tools: { listChanged: false },
-    },
-  });
+  const server = new McpServer(
+    { name: 'bucketeer-docs', version: '1.0.0' },
+    { capabilities: { tools: { listChanged: false } } }
+  );
 
   const mcpTools = createAllMcpTools(searchService);
 
