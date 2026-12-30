@@ -9,7 +9,7 @@ This project provides a Model Context Protocol (MCP) server for Bucketeer docume
 ### Requirements
 
 - Node.js 18+
-- npm
+- pnpm 10
 
 ### Installation Steps
 
@@ -23,25 +23,25 @@ cd bucketeer-docs-local-mcp-server
 2. Install dependencies:
 
 ```bash
-npm install
+pnpm install
 ```
 
 3. Build the project:
 
 ```bash
-npm run build
+pnpm build
 ```
 
 4. Build the document index:
 
 ```bash
-npm run build:index
+pnpm build:index
 ```
 
 ## Starting the Server
 
 ```bash
-npm start
+pnpm start
 ```
 
 ## Document Sources
@@ -64,7 +64,7 @@ The server automatically fetches and indexes documentation from the [bucketeer-i
   - Files are cached locally in `files/docs/` directory as JSON files
   - Document index is stored in `files/index/document-index.json`
   - GitHub cache stored in `files/docs/github_cache.json` with SHA-based change detection
-  - Use `npm run build:index:force` to force rebuild the entire index
+  - Use `pnpm build:index:force` to force rebuild the entire index
 
 ## Using with npx
 
@@ -117,8 +117,8 @@ This will automatically configure the MCP server in your Cursor settings. After 
   "mcpServers": {
     "bucketeer-docs": {
       "type": "stdio",
-      "command": "npm",
-      "args": ["start", "--prefix", "/path/to/bucketeer-docs-local-mcp-server"]
+      "command": "node",
+      "args": ["/path/to/bucketeer-docs-local-mcp-server/dist/main.js"]
     }
   }
 }
@@ -163,15 +163,15 @@ When the MCP server is running, the following tools are available:
 
 ## Development Commands
 
-- `npm run build` - Compile TypeScript files to `dist/` directory
-- `npm run build:index` - Build/update the document index from GitHub repository
-- `npm run build:index:force` - Force rebuild the entire index (ignores cache)
+- `pnpm build` - Compile TypeScript files to `dist/` directory
+- `pnpm build:index` - Build/update the document index from GitHub repository
+- `pnpm build:index:force` - Force rebuild the entire index (ignores cache)
 - `npx @bucketeer/docs-local-mcp-server build-index` - Build index using npx
 - `npx @bucketeer/docs-local-mcp-server build-index --force` - Force rebuild index using npx
-- `npm run dev:index` - Build and update index in development mode
-- `npm run dev` - Build and start server in development mode
-- `npm run lint` - Run Biome linting
-- `npm run lint:fix` - Run Biome linting and fix linting errors
+- `pnpm dev:index` - Build and update index in development mode
+- `pnpm dev` - Build and start server in development mode
+- `pnpm lint` - Run Biome linting
+- `pnpm lint:fix` - Run Biome linting and fix linting errors
 
 ## Configuration
 
