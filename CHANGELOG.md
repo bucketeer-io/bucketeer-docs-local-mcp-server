@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.2](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/compare/v1.3.1...v1.3.2) (2026-12-31)
+
+
+### Build System
+
+* **deps:** bump amannn/action-semantic-pull-request action to v6.1.5 ([#117](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/issues/117)) ([39b1c1e](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/commit/39b1c1e8dec1aec6ab03d5afe285d05eb5285dee))
+* **deps:** bump dependency axios to v1.23.0 ([#107](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/issues/107)) ([aab9ead](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/commit/aab9ead1cc1f196956abff257f9a19cc8c1604a3))
+* **deps:** bump pnpm to v10.34.10 ([#121](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/issues/121)) ([e281f2f](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/commit/e281f2fe9ec99dc26b7d7aaebb324d123adba45a))
+* **deps:** bump pnpm to v10.34.11 ([#127](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/issues/127)) ([0bff616](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/commit/0bff616d4c377c3f75845eb9a376996d2a80af42))
+* **deps:** bump pnpm/action-setup action to v6.1.1 ([#122](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/issues/122)) ([2ad07d1](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/commit/2ad07d1676c8b375aa470712a5152afa06b9ef9c))
+* migrate from npm to pnpm ([#119](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/issues/119)) ([15b5d4b](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/commit/15b5d4b6049ff1767ec9dad723b3cfacdb951b27))
+
 ## [1.3.1](https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server/compare/v1.3.0...v1.3.1) (2026-12-26)
 
 
